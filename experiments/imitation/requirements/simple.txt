@@ -1,0 +1,11 @@
+-r policy.txt
+
+pandas==2.3.3
+pyarrow==24.0.0
+decord==0.6.0
+PyYAML==6.0.3
+fastapi==0.121.3
+uvicorn==0.38.0
+
+huggingface_hub[cli]
+wandb==0.26.1

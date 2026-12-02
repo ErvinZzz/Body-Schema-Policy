@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Body Schema Policy
+.DS_Store
+.venv-*/
+data/
+runs/
+wandb/
+/SIMPLE/
+*.pt
+*.pth
+*.safetensors

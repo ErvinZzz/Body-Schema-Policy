@@ -1,0 +1,10 @@
+# Python 3.10. Install the cu128 builds of torch and torchvision first.
+setuptools<80
+torch==2.7.1
+torchvision==0.22.1
+sapien==3.0.0b1
+gymnasium==0.29.1
+numpy==1.26.4
+h5py==3.16.0
+mani_skill @ git+https://github.com/haosulab/ManiSkill.git@17121e3f96e3ee3ed0c03610b17f8bc2864617af
+mshab @ git+https://github.com/arth-shukla/mshab.git@e9ff3d23496d38e4431c8d913e147ffa007f7f72
